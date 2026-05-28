@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: sans-serif;
+  background: #f59e0b; /* Full Page Theme Yellow */
+}
+
+/* Custom Wave Layout Shapes using clip-path variants */
+.wave-right-curve {
+  clip-path: ellipse(100% 55% at 50% 45%);
+}
+
+.wave-left-curve {
+  clip-path: ellipse(100% 60% at 50% 55%);
+}
+
+/* Premium Web-Themed Buttons style */
+.portfolio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30em;
+  font-family: inherit;
+  font-weight: 900;
+  border: none;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  cursor: pointer;
+  transition: color 0.5s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.15), -6px -6px 12px rgba(255, 255, 255, 0.15);
+}
+
+.portfolio-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  border-radius: 30em;
+  transition: width 0.5s ease;
+  z-index: -1;
+}
+
+.portfolio-btn:hover::before {
+  width: 100%;
+}
+
+.portfolio-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Dark Button Variant: Slate-950 bg, fills with Amber gradient on hover */
+.portfolio-btn-dark {
+  background-color: #020617; /* slate-950 */
+  color: #ffffff;
+}
+
+.portfolio-btn-dark::before {
+  background-image: linear-gradient(to right, #f59e0b 0%, #eab308 100%); /* amber-500 to yellow-500 */
+}
+
+.portfolio-btn-dark:hover {
+  color: #020617; /* slate-950 */
+  box-shadow: 6px 6px 15px rgba(245, 158, 11, 0.4), -6px -6px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Light Button Variant: White bg, fills with Slate-950 gradient on hover */
+.portfolio-btn-light {
+  background-color: #ffffff;
+  color: #020617; /* slate-950 */
+}
+
+.portfolio-btn-light::before {
+  background-image: linear-gradient(to right, #020617 0%, #0f172a 100%); /* slate-950 to slate-900 */
+}
+
+.portfolio-btn-light:hover {
+  color: #ffffff;
+  box-shadow: 6px 6px 15px rgba(0, 0, 0, 0.2), -6px -6px 15px rgba(255, 255, 255, 0.3);
+}
