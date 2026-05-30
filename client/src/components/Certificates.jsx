@@ -60,20 +60,20 @@ function Certificates() {
   const secondRowItems = certifications.slice(4, 7);
 
   return (
-    <section 
-      id="certificates" 
+    <section
+      id="certificates"
       // Changed justify-start to justify-center to automatically push content down towards the center/bottom on larger screens
       className="relative bg-[#ca8a04] pt-[16rem] md:pt-[22rem] pb-[12rem] min-h-screen w-full flex flex-col justify-center items-center overflow-hidden font-sans"
     >
-      
+
       {/* SEAMLESS TOP WAVE CURVE */}
       <div className="absolute top-0 left-0 w-full rotate-180 pointer-events-none transform -translate-y-[1px] z-10">
-        <svg 
-          viewBox="0 0 1440 120" 
-          preserveAspectRatio="none" 
+        <svg
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
           className="w-full h-[60px] md:h-[90px] fill-white"
         >
-          <path d="M0,40 C320,120 720,0 1120,100 C1280,140 1360,80 1440,60 L1440,120 L0,120 Z"></path>
+          <path d="M0,120 C360,0 1080,0 1440,120 L1440,120 L0,120 Z"></path>
         </svg>
       </div>
 
@@ -86,12 +86,12 @@ function Certificates() {
 
       {/* Main Grid Content Area Layout Frame */}
       <div className="max-w-[94rem] w-full mx-auto px-6 md:px-12 flex flex-col gap-y-12 relative z-20 items-center justify-center">
-        
+
         {/* ROW 1: Explicit 4 Column Grid Alignment Map */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-12 w-full items-stretch justify-center">
           {firstRowItems.map((cert, index) => (
-            <div 
-              key={index} 
+            <div
+              key={index}
               className="bg-white rounded-[32px] p-6 md:p-8 border border-amber-950/10 flex flex-col justify-between shadow-2xl transition-all duration-300 hover:-translate-y-2 text-left items-start w-full h-full"
             >
               <div className="space-y-5 w-full">
@@ -99,7 +99,7 @@ function Certificates() {
                 <div className="text-3xl bg-amber-50 w-14 h-14 flex items-center justify-center rounded-2xl border border-amber-100/70 shrink-0 shadow-inner">
                   {cert.icon}
                 </div>
-                
+
                 <div className="space-y-1">
                   <h3 className="text-base md:text-lg font-black text-slate-950 tracking-tight leading-snug line-clamp-3 min-h-[4rem]">
                     {cert.title}
@@ -112,10 +112,10 @@ function Certificates() {
 
               {/* Massive View Action Button Anchor Segment */}
               <div className="w-full pt-6 mt-6 border-t border-slate-100 flex justify-center">
-                <a 
+                <a
                   href={cert.pdfFile}
-                  target="_blank" 
-                  rel="noreferrer" 
+                  target="_blank"
+                  rel="noreferrer"
                   className="portfolio-btn portfolio-btn-dark text-base px-8 py-5 tracking-wider w-full"
                 >
                   📄 VIEW PDF CERTIFICATE
@@ -128,8 +128,8 @@ function Certificates() {
         {/* ROW 2: Explicit 3 Column Grid Alignment Map */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-12 w-full items-stretch justify-center">
           {secondRowItems.map((cert, index) => (
-            <div 
-              key={index} 
+            <div
+              key={index}
               className="bg-white rounded-[32px] p-6 md:p-8 border border-amber-950/10 flex flex-col justify-between shadow-2xl transition-all duration-300 hover:-translate-y-2 text-left items-start w-full h-full"
             >
               <div className="space-y-5 w-full">
@@ -137,7 +137,7 @@ function Certificates() {
                 <div className="text-3xl bg-amber-50 w-14 h-14 flex items-center justify-center rounded-2xl border border-amber-100/70 shrink-0 shadow-inner">
                   {cert.icon}
                 </div>
-                
+
                 <div className="space-y-1">
                   <h3 className="text-base md:text-lg font-black text-slate-950 tracking-tight leading-snug line-clamp-3 min-h-[4rem]">
                     {cert.title}
@@ -150,10 +150,10 @@ function Certificates() {
 
               {/* Massive View Action Button Anchor Segment */}
               <div className="w-full pt-6 mt-6 border-t border-slate-100 flex justify-center">
-                <a 
+                <a
                   href={cert.pdfFile}
-                  target="_blank" 
-                  rel="noreferrer" 
+                  target="_blank"
+                  rel="noreferrer"
                   className="portfolio-btn portfolio-btn-dark text-base px-8 py-5 tracking-wider w-full"
                 >
                   📄 VIEW PDF CERTIFICATE
@@ -167,12 +167,12 @@ function Certificates() {
 
       {/* SEAMLESS BOTTOM WAVE CURVE */}
       <div className="absolute bottom-0 left-0 w-full pointer-events-none transform translate-y-[1px] z-10">
-        <svg 
-          viewBox="0 0 1440 120" 
-          preserveAspectRatio="none" 
+        <svg
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
           className="w-full h-[60px] md:h-[90px] fill-white"
         >
-          <path d="M0,40 C320,120 720,0 1120,100 C1280,140 1360,80 1440,60 L1440,120 L0,120 Z"></path>
+          <path d="M0,120 C360,0 1080,0 1440,120 L1440,120 L0,120 Z"></path>
         </svg>
       </div>
 
